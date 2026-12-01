@@ -13,6 +13,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [Plugins and Extensions](#plugins-and-extensions)
 - [Local Apps](#local-apps)
 - [Command Line Tools](#command-line-tools)
+- [Coding Agent Plans](#coding-agent-plans)
 - [Task Management for AI Coding](#task-management-for-ai-coding)
 - [Documentation for AI Coding](#documentation-for-ai-coding)
 - [Communities \& Job Boards](#communities--job-boards)
@@ -127,6 +128,10 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [OpenCode](https://opencode.ai/) - Open-source AI coding agent for the terminal with LSP support, 75+ LLM providers, and multi-session workflows.
 - [onWatch](https://github.com/onllm-dev/onwatch) - Open-source Go CLI that tracks AI API quota usage across 7 providers (Anthropic, OpenAI, GitHub Copilot, MiniMax, and more). Works with Claude Code, Codex CLI, Cursor, Cline, and other vibe coding tools. Background daemon, <50MB RAM, zero telemetry.
 - [pyscn](https://github.com/ludo-technologies/pyscn) - Code quality analyzer for vibe-coded Python. Detects dead code, clones, complexity issues, and coupling problems with MCP integration for AI assistants.
+
+## Coding Agent Plans
+
+- [dl.new](https://dl.new/?utm_source=awesome-vibe-coding&utm_medium=listing&utm_campaign=growth-46) - Flat-rate plan for coding agents (Claude Code, OpenCode, Cline and similar) on open models DeepSeek V4.1 Flash and Kimi K3.1, with one key and a one-line install that sets up your coding agent. Free tier with 10M DeepSeek tokens/week and no card; plans from $7/mo.
 
 ## Task Management for AI Coding
 
