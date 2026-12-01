@@ -95,6 +95,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) - Open-source version of Bolt.new with Electron desktop apps, 19+ AI providers, and local model support via Ollama.
 - [Superset](https://github.com/superset-sh/superset) - Desktop app to orchestrate multiple AI coding agents in parallel (Claude Code, Codex, etc.) with Git worktree isolation.
 - [Parallel Code](https://github.com/johannesjo/parallel-code) - Desktop app for running multiple AI coding agents (Claude Code, Codex CLI, Gemini CLI) simultaneously in isolated git worktrees.
+- [DASH](https://dashcanvas.dev/?utm_source=github&utm_medium=list&utm_content=awesome-vibe-coding) - Windows and macOS desktop canvas that runs several AI coding agents (Claude Code, Codex, Antigravity, Grok, OpenCode, Kimi) in real terminals side by side, with a task board and live git diff. Paid, 3-day free trial.
 
 ## Command Line Tools
 
