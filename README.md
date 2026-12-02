@@ -95,6 +95,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) - Open-source version of Bolt.new with Electron desktop apps, 19+ AI providers, and local model support via Ollama.
 - [Superset](https://github.com/superset-sh/superset) - Desktop app to orchestrate multiple AI coding agents in parallel (Claude Code, Codex, etc.) with Git worktree isolation.
 - [Parallel Code](https://github.com/johannesjo/parallel-code) - Desktop app for running multiple AI coding agents (Claude Code, Codex CLI, Gemini CLI) simultaneously in isolated git worktrees.
+- [GravityBox](https://github.com/Enzoo404/gravitybox) - Free, open-source (MIT) native companion for Google Antigravity (macOS Swift 6 / Windows Tauri 2) with a live in-IDE telemetry HUD, local/SSH quota tracking, and read-only SQLite cost analytics.
 
 ## Command Line Tools
 
