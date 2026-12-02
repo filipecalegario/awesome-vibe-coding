@@ -25,6 +25,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [Vibe coding - Wikipedia](https://en.wikipedia.org/wiki/Vibe_coding) - Wikipedia article defining vibe coding and tracing its origin.
 - [Vibe coding is passé - The New Stack](https://thenewstack.io/vibe-coding-is-passe/) - Karpathy's evolution of the concept toward "agentic engineering".
 - [automata/aicodeguide](https://github.com/automata/aicodeguide) - A roadmap to start coding with AI.
+- [Learn Magic](https://learnmagic.ai) - Free guide for people who have never written code: a no-sign-up demo that builds a small working tool from one sentence, then short guides and paste-in build prompts.
 
 ## Browser-based Tools
 
