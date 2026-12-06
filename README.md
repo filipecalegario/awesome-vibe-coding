@@ -61,7 +61,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [Orchids](https://www.orchids.app/) - The Vibe Coding IDE that can build, watch, and listen on par with a human developer.
 - [Trae IDE](https://www.trae.ai/) - Free AI IDE by ByteDance with Builder Mode, free access to GPT-4o, Claude Sonnet, and DeepSeek R1.
 - [Devin](https://devin.ai/) - Autonomous AI software engineer by Cognition with its own IDE, shell, browser, and cloud sandbox.
-- [CresoEdit](https://github.com/cresohq/cresoedit) - Free, open-source native macOS code editor in Rust that runs Claude Code, Codex, Cursor, OpenCode, Antigravity, and Pi with your own subscriptions, next to Git and a terminal.
+- [CresoEdit](https://github.com/cresohq/cresoedit) - Free, open-source native macOS and Linux code editor in Rust that runs Claude Code, Codex, Cursor, OpenCode, Antigravity, and Pi with your own subscriptions, next to Git and a terminal.
 
 ## Mobile Apps
 
