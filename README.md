@@ -84,6 +84,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [Junie](https://github.com/JetBrains/Junie) - LLM-agnostic coding agent by JetBrains for terminal, IDE, and CI/CD.
 - [copilot.vim](https://github.com/github/copilot.vim) - Official GitHub Copilot plugin for Vim/Neovim.
 - [Cody](https://sourcegraph.com/cody) - Free AI code assistant by Sourcegraph with deep codebase understanding and code indexing.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers (keyless hosted docs + Ed25519 prepaid spend-only), Claude Code plugin, and Agent Skill giving coding agents bounded prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero withdrawal endpoints.
 - [Qodo Gen](https://www.qodo.ai/) - AI-powered coding platform for VS Code with testing, code review, and agentic tools.
 - [Skills.sh](https://skills.sh/) - Open ecosystem by Vercel for installing reusable AI agent skills with a single command across 18+ platforms.
 
