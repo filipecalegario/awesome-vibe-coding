@@ -50,6 +50,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [Emergent](https://emergent.sh/) - Multi-agent AI app builder that plans, codes, tests, and deploys full-stack web and mobile apps autonomously.
 - [Manus](https://manus.im/) - Autonomous AI agent for end-to-end project automation, from research to deployment.
 - [Same.new](https://same.new/) - AI web builder for cloning and creating websites from descriptions.
+- [PeerMake](https://peermake.app) - Build, test and host web apps from a plain description or your own coding agent over MCP, with a private SQL database per app. The cardless Free plan (private preview) includes full .zip and .sql export; publishing starts on Starter.
 
 ## IDEs and Code Editors
 
