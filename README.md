@@ -95,6 +95,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) - Open-source version of Bolt.new with Electron desktop apps, 19+ AI providers, and local model support via Ollama.
 - [Superset](https://github.com/superset-sh/superset) - Desktop app to orchestrate multiple AI coding agents in parallel (Claude Code, Codex, etc.) with Git worktree isolation.
 - [Parallel Code](https://github.com/johannesjo/parallel-code) - Desktop app for running multiple AI coding agents (Claude Code, Codex CLI, Gemini CLI) simultaneously in isolated git worktrees.
+- [Verre](https://github.com/EveningStudy/verre) - Lightweight (~14 MB) open-source Rust + Tauri 2 desktop and web client for running 22 official coding agent CLIs (Claude Code, Codex, Gemini CLI, DeepSeek, OpenCode, etc.) in one window with zero prompt/MCP injection, raw JSON wire logs, and LAN/Tailscale mobile remote approvals.
 
 ## Command Line Tools
 

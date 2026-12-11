@@ -95,6 +95,7 @@
 - [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) - Electron 데스크톱 앱, 19개 이상의 AI 제공자, Ollama를 통한 로컬 모델 지원을 갖춘 Bolt.new의 오픈소스 버전.
 - [Superset](https://github.com/superset-sh/superset) - Git worktree 격리를 통해 여러 AI 코딩 에이전트(Claude Code, Codex 등)를 병렬로 오케스트레이션하는 데스크톱 앱.
 - [Parallel Code](https://github.com/johannesjo/parallel-code) - 격리된 git worktree에서 여러 AI 코딩 에이전트(Claude Code, Codex CLI, Gemini CLI)를 동시에 실행하는 데스크톱 앱.
+- [Verre](https://github.com/EveningStudy/verre) - 프롬프트·MCP 주입 없이 Claude Code, Codex, Gemini CLI 등 22개 공식 코딩 에이전트 CLI를 한 창에서 실행하고 원본 JSON 로그 확인 및 LAN/Tailscale 모바일 승인을 지원하는 약 14 MB Rust + Tauri 2 기반 오픈소스 클라이언트.
 
 ## 명령행 도구
 
