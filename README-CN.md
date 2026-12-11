@@ -95,6 +95,7 @@
 - [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) - Bolt.new的开源版本，具有Electron桌面应用、19+个AI提供商和通过Ollama的本地模型支持。
 - [Superset](https://github.com/superset-sh/superset) - 桌面应用，可并行编排多个AI编程代理（Claude Code、Codex等），具有Git worktree隔离。
 - [Parallel Code](https://github.com/johannesjo/parallel-code) - 在隔离的git worktree中同时运行多个AI编程代理（Claude Code、Codex CLI、Gemini CLI）的桌面应用。
+- [Verre](https://github.com/EveningStudy/verre) - 约 14 MB 的开源 Rust + Tauri 2 桌面与网页客户端，在同一窗口原样运行 Claude Code、Codex、Gemini CLI、DeepSeek 等 22 种官方编程 CLI，零提示词与 MCP 注入，支持原始 JSON 日志核验与局域网/Tailscale 手机远程审批。
 
 ## 命令行工具
 
