@@ -95,7 +95,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) - Open-source version of Bolt.new with Electron desktop apps, 19+ AI providers, and local model support via Ollama.
 - [Superset](https://github.com/superset-sh/superset) - Desktop app to orchestrate multiple AI coding agents in parallel (Claude Code, Codex, etc.) with Git worktree isolation.
 - [Parallel Code](https://github.com/johannesjo/parallel-code) - Desktop app for running multiple AI coding agents (Claude Code, Codex CLI, Gemini CLI) simultaneously in isolated git worktrees.
-- [Dogoyoko](https://dogoyoko.com/) - Native pixel-art desktop dog for macOS and Windows that shows what Claude Code, Codex, Cursor and Gemini CLI are doing and barks "Done!" when a task finishes.
+- [Dogoyoko](https://dogoyoko.com/) - Native animated desktop dog for macOS and Windows that shows what Claude Code, Codex, Cursor and Gemini CLI are doing and barks "Done!" when a task finishes.
 
 ## Command Line Tools
 
