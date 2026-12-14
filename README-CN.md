@@ -65,6 +65,7 @@
 ## 移动应用
 
 - [VibeCode](https://www.vibecodeapp.com/) - 构建应用的应用。适用于iOS和Android。
+- [HachiNeo](https://github.com/chenshi723/hachineo/blob/main/README.zh-CN.md) - 免费零遥测的 100% 纯原生 144Hz 安卓本地 AI 编程工作站，免 Root 本地直跑官方原版 Antigravity CLI（`agy`）、Gemini 及 329 个原生 Termux Linux 工具链，支持手机原地编译签名 APK、平板三栏分屏与 Android 16+ 全厂商原生工作岛。
 
 ## 插件和扩展
 
