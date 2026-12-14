@@ -65,6 +65,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 ## Mobile Apps
 
 - [VibeCode](https://www.vibecodeapp.com/) - The app that builds apps. Available on iOS and Android.
+- [HachiNeo](https://github.com/chenshi723/hachineo) - Free, zero-telemetry pure-native 144Hz Android AI coding workstation running the official unmodified Antigravity CLI (`agy`) & Gemini locally with 329 no-root Termux Linux tools, on-device APK builds, 3-pane tablet UI, and Android 16+ native Work Island.
 
 ## Plugins and Extensions
 
