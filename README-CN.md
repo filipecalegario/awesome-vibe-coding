@@ -86,6 +86,7 @@
 - [Cody](https://sourcegraph.com/cody) - Sourcegraph推出的免费AI代码助手，具有深度代码库理解和代码索引功能。
 - [Qodo Gen](https://www.qodo.ai/) - AI驱动的VS Code编程平台，具有测试、代码审查和代理工具。
 - [Skills.sh](https://skills.sh/) - Vercel推出的开放生态系统，可通过单条命令在18+个平台上安装可复用的AI代理技能。
+- [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore) - 在 DeepSeek Harness 里试玩互动作品，为支持改编的作品生成附带原作者署名的提示词草稿。
 
 ## 本地应用
 
