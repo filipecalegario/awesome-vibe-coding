@@ -65,6 +65,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 ## Mobile Apps
 
 - [VibeCode](https://www.vibecodeapp.com/) - The app that builds apps. Available on iOS and Android.
+- [Redock](https://redock.dev/) - Continue a Claude Code or Codex session from iOS or Android and preview the web app running on your computer over SSH.
 
 ## Plugins and Extensions
 
