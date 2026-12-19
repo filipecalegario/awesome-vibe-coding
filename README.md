@@ -87,6 +87,8 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [Qodo Gen](https://www.qodo.ai/) - AI-powered coding platform for VS Code with testing, code review, and agentic tools.
 - [Skills.sh](https://skills.sh/) - Open ecosystem by Vercel for installing reusable AI agent skills with a single command across 18+ platforms.
 
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Open-source (Apache-2.0), self-hosted context plane for coding agents: persistent memory linked to indexed code symbols with automatic stale-memory detection when code changes, plus document search and run history over MCP.
+
 ## Local Apps
 
 - [CCHub](https://github.com/Moresl/cchub) - Desktop app for managing the Claude Code ecosystem — MCP server marketplace, config profile switching, workflow templates, security audit, and autopilot. Built with Tauri + React + Rust.
