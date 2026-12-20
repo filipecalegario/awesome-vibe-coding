@@ -86,6 +86,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [Cody](https://sourcegraph.com/cody) - Free AI code assistant by Sourcegraph with deep codebase understanding and code indexing.
 - [Qodo Gen](https://www.qodo.ai/) - AI-powered coding platform for VS Code with testing, code review, and agentic tools.
 - [Skills.sh](https://skills.sh/) - Open ecosystem by Vercel for installing reusable AI agent skills with a single command across 18+ platforms.
+- [eu-einvoice-skill](https://github.com/francis-lhj1994/eu-einvoice-skill) - Open-source Agent Skill, Claude Code Plugin, and keyless Remote MCP equipping AI coding agents to build, validate, and convert European EN 16931 e-invoices (XRechnung, Factur-X PDF/A-3b, Peppol UBL), DATEV/FEC accounting exports, and SEPA XML batches.
 
 ## Local Apps
 
