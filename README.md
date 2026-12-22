@@ -127,6 +127,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [OpenCode](https://opencode.ai/) - Open-source AI coding agent for the terminal with LSP support, 75+ LLM providers, and multi-session workflows.
 - [onWatch](https://github.com/onllm-dev/onwatch) - Open-source Go CLI that tracks AI API quota usage across 7 providers (Anthropic, OpenAI, GitHub Copilot, MiniMax, and more). Works with Claude Code, Codex CLI, Cursor, Cline, and other vibe coding tools. Background daemon, <50MB RAM, zero telemetry.
 - [pyscn](https://github.com/ludo-technologies/pyscn) - Code quality analyzer for vibe-coded Python. Detects dead code, clones, complexity issues, and coupling problems with MCP integration for AI assistants.
+- [Veselo AI](https://github.com/KOLAYDER69/veselo-ai) - Unified OpenAI and Anthropic Messages API gateway with CLI (`npx veselo-ai`), Homebrew tap, SDKs (JSR, Go, PHP, Rust), and remote OAuth 2.1 MCP server (`https://veselo.ai/mcp`) connecting Claude Code, Cursor, VS Code, and Codex to 205 LLM, video, image, and audio models.
 
 ## Task Management for AI Coding
 
