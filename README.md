@@ -150,6 +150,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [EnzeD/vibe-coding](https://github.com/EnzeD/vibe-coding) - The Ultimate Guide to Vibe Coding with best practices and tips.
 - [Claude Code Organizer](https://github.com/mcpware/claude-code-organizer) - Visual dashboard and MCP server to organize Claude Code memories, skills, MCP servers, and hooks with scope hierarchy and drag-and-drop.
 - 🔥 [getdesign.md](https://getdesign.md/) - Browsable library of DESIGN.md files curated from real websites.
+- [ShipFix common errors](https://getshipfix.com/#fixes) - Free written fixes for errors in AI-built Supabase, Stripe and Vite apps (RLS policy violations, auth redirects to localhost, webhook signatures, blank deploys), with cause, fix and how to verify.
 
 ## Communities & Job Boards
 
