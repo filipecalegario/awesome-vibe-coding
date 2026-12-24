@@ -89,6 +89,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 
 ## Local Apps
 
+- [Alook](https://alook.ai) - Open-source desktop and web workspace for teams to collaborate with local Claude Code, Codex, and OpenCode agents in shared rooms (also includes free browser config tools for [opencode.json](https://alook.ai/tools/opencode-config-generator) and [Codex config.toml](https://alook.ai/tools/codex-config-generator)).
 - [CCHub](https://github.com/Moresl/cchub) - Desktop app for managing the Claude Code ecosystem — MCP server marketplace, config profile switching, workflow templates, security audit, and autopilot. Built with Tauri + React + Rust.
 
 - 🔥 [Dyad](https://www.dyad.sh/) - Free, local, open-source AI app builder. Model-agnostic, supports cloud models and local via Ollama.
