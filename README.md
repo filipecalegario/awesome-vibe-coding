@@ -95,6 +95,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) - Open-source version of Bolt.new with Electron desktop apps, 19+ AI providers, and local model support via Ollama.
 - [Superset](https://github.com/superset-sh/superset) - Desktop app to orchestrate multiple AI coding agents in parallel (Claude Code, Codex, etc.) with Git worktree isolation.
 - [Parallel Code](https://github.com/johannesjo/parallel-code) - Desktop app for running multiple AI coding agents (Claude Code, Codex CLI, Gemini CLI) simultaneously in isolated git worktrees.
+- [MacAwake](https://macawake.cc/) - Native macOS menu-bar app (Apple silicon, macOS 13+) that keeps the Mac awake while local AI coding agents (Claude Code, Codex) are working, and holds the Wi-Fi switch until the current agent task is idle. Free tier covers the open-lid wake timer; Pro adds closed-lid operation.
 
 ## Command Line Tools
 
