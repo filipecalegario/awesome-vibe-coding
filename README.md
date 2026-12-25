@@ -158,6 +158,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [/r/ChatGPTCoding](https://www.reddit.com/r/ChatGPTCoding/)
 - [Vibe Coding Forem](https://vibe.forem.com/) - Community forum for AI-assisted development discussions.
 - [Vibe Coding Community](https://github.com/Vibe-Coding-Community) - A space for sharing tools, best practices, and projects created with vibe coding.
+- [Vibesmena](https://vibesmena.ru/en/) - Free Telegram matching bot (@VibechangeBot) for finding a vibe-coding partner or 3+ person mini-team, plus 34 open-source practical guides.
 
 ## News and Social Media
 
