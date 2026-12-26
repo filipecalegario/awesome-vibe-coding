@@ -158,6 +158,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [/r/ChatGPTCoding](https://www.reddit.com/r/ChatGPTCoding/)
 - [Vibe Coding Forem](https://vibe.forem.com/) - Community forum for AI-assisted development discussions.
 - [Vibe Coding Community](https://github.com/Vibe-Coding-Community) - A space for sharing tools, best practices, and projects created with vibe coding.
+- [Duomika](https://duomika.com/) - Open, ad-free playground and 10-second HTML5 hosting lab for vibe-coded games, toys, and simulators (335+ builds), with a blind Claude vs Gemini vs Codex battle arena and an official Remote MCP server for one-prompt publishing.
 
 ## News and Social Media
 
