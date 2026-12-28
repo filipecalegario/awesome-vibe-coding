@@ -128,6 +128,8 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [onWatch](https://github.com/onllm-dev/onwatch) - Open-source Go CLI that tracks AI API quota usage across 7 providers (Anthropic, OpenAI, GitHub Copilot, MiniMax, and more). Works with Claude Code, Codex CLI, Cursor, Cline, and other vibe coding tools. Background daemon, <50MB RAM, zero telemetry.
 - [pyscn](https://github.com/ludo-technologies/pyscn) - Code quality analyzer for vibe-coded Python. Detects dead code, clones, complexity issues, and coupling problems with MCP integration for AI assistants.
 
+- [cli-relay](https://github.com/cjs2005629611-sys/cli-relay) - Open-source (MIT), zero-token quota-aware handoff wrapper for 12 AI coding CLIs (Codex, Claude Code, Antigravity, Gemini CLI, OpenCode, Aider, Qwen, Cursor, Copilot, Cline, Goose, Kiro) plus custom JSON adapters. Alerts without interrupting at `<=10%` quota, and on `HTTP 429` / `0%` exhaustion locally packages full diffs, `AGENTS.md`/`CLAUDE.md`, error hints, and secret-redacted logs for one-key CLI switching or clipboard handoff (`[c]`) to IDEs.
+
 ## Task Management for AI Coding
 
 - [Boomerang Tasks](https://docs.roocode.com/features/boomerang-tasks) - Automatically break down complex projects into smaller, manageable pieces.
