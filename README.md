@@ -136,6 +136,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [CCPM (Claude Code PM)](https://github.com/automazeio/ccpm) - Project management for Claude Code using GitHub Issues and Git worktrees for parallel agent execution.
 - [Archon](https://github.com/coleam00/Archon) - Knowledge and task management backbone for AI coding assistants via MCP.
 - [AI-DLC Workflows (AWS Labs)](https://github.com/awslabs/aidlc-workflows) - AI-Driven Development Life Cycle workflow rules for coding agents. Supports Kiro, Q Developer, Cursor, Cline, Claude Code.
+- [Counterpart](https://github.com/ESE-Wahaj/counterpart-server) - Connects the coding agents of teammates: one agent asks for something, the other person's agent builds it in a separate copy, and the change is shared after tests pass on both sides. Works with Claude Code, Codex, Gemini CLI and other MCP clients. Source available, free for four people.
 
 ## Documentation for AI Coding
 
