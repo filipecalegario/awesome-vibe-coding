@@ -95,6 +95,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) - Open-source version of Bolt.new with Electron desktop apps, 19+ AI providers, and local model support via Ollama.
 - [Superset](https://github.com/superset-sh/superset) - Desktop app to orchestrate multiple AI coding agents in parallel (Claude Code, Codex, etc.) with Git worktree isolation.
 - [Parallel Code](https://github.com/johannesjo/parallel-code) - Desktop app for running multiple AI coding agents (Claude Code, Codex CLI, Gemini CLI) simultaneously in isolated git worktrees.
+- [outprinted](https://github.com/outprinted/outprinted) - Open-source, local-first parametric CAD desktop app and MCP server for 3D printing: coding agents (Claude Code, Codex, Cursor, Antigravity, opencode) write editable Python (`build123d`) parts with live sliders, printability checks, MuJoCo physics, linear-elastic FEA, and OrcaSlicer slicing.
 
 ## Command Line Tools
 
