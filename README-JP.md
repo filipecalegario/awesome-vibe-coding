@@ -95,6 +95,7 @@
 - [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) - Electronデスクトップアプリ、19以上のAIプロバイダー、Ollama経由のローカルモデルサポートを備えたBolt.newのオープンソース版。
 - [Superset](https://github.com/superset-sh/superset) - Git worktree分離により複数のAIコーディングエージェント（Claude Code、Codexなど）を並列でオーケストレーションするデスクトップアプリ。
 - [Parallel Code](https://github.com/johannesjo/parallel-code) - 分離されたgit worktreeで複数のAIコーディングエージェント（Claude Code、Codex CLI、Gemini CLI）を同時に実行するデスクトップアプリ。
+- [Verre](https://github.com/EveningStudy/verre) - Claude Code、Codex、Gemini CLI など 22 種の公式コーディングエージェント CLI をプロンプト・MCP 注入なしで 1 つのウィンドウに統合し、生 JSON ログ検証と LAN/Tailscale モバイル承認に対応する約 14 MB の Rust + Tauri 2 製オープンソースクライアント。
 
 ## コマンドラインツール
 
