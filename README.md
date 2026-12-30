@@ -160,7 +160,6 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [Vibe Coding Community](https://github.com/Vibe-Coding-Community) - A space for sharing tools, best practices, and projects created with vibe coding.
 - [Vibe Coders Club](https://www.skool.com/vibe-coders-club-7300) - Free Skool community for building apps with AI, with courses on Cursor, Codex and vibe coding skills.
 
-
 ## News and Social Media
 
 > This section displays items in reverse chronological order, with the most recent entries at the top.
