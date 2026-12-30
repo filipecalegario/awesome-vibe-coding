@@ -158,6 +158,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 - [/r/ChatGPTCoding](https://www.reddit.com/r/ChatGPTCoding/)
 - [Vibe Coding Forem](https://vibe.forem.com/) - Community forum for AI-assisted development discussions.
 - [Vibe Coding Community](https://github.com/Vibe-Coding-Community) - A space for sharing tools, best practices, and projects created with vibe coding.
+- [Awesome Vibecoded Apps](https://github.com/levz0r/awesome-vibecoded-apps) - Curated list of apps, games, and CLI tools built with vibe coding, with links checked weekly.
 
 ## News and Social Media
 
