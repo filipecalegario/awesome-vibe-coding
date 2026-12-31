@@ -65,6 +65,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 ## Mobile Apps
 
 - [VibeCode](https://www.vibecodeapp.com/) - The app that builds apps. Available on iOS and Android.
+- [Cosyra](https://cosyra.com/) - Run coding agents, tests and app previews in a cloud workspace from iPhone or Android.
 
 ## Plugins and Extensions
 
