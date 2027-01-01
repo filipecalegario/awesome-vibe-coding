@@ -98,6 +98,8 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 
 - [Sculta Workbench](https://github.com/celandineakina-cpu/sculta-workbench) - Native Windows desktop workbench built on Sculta: visual Web/3D/game editing with AST-safe 0-token deterministic writes, 180-frame physics preflight before scene commits, and BYOK multi-agent review. MIT licensed.
 
+- [Sculta Workbench](https://github.com/celandineakina-cpu/sculta-workbench) - Native Windows desktop workbench built on Sculta: visual Web/3D/game editing with AST-safe 0-token deterministic writes, 180-frame physics preflight before scene commits, and BYOK multi-agent review. MIT licensed.
+
 ## Command Line Tools
 
 - 🔥 [anthropics/claude-code](https://github.com/anthropics/claude-code) - Coding agent that understands your codebase, automates tasks, explains code, and manages Git, all via natural language.
