@@ -1,3 +1,4 @@
+
 # Awesome Vibe Coding [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) <!-- omit in toc -->
 
 > Uma lista selecionada de referências sobre vibe coding, colaborando com IA para escrever código.
@@ -127,6 +128,7 @@
 - [OpenCode](https://opencode.ai/) - Agente de codificação com IA de código aberto para o terminal com suporte a LSP, 75+ provedores de LLM e fluxos de trabalho multi-sessão.
 - [onWatch](https://github.com/onllm-dev/onwatch) - CLI Go de código aberto que rastreia o uso de cota de API de IA em 7 provedores (Anthropic, OpenAI, GitHub Copilot, MiniMax e mais). Funciona com Claude Code, Codex CLI, Cursor, Cline e outras ferramentas de vibe coding. Daemon em background, <50MB RAM, zero telemetria.
 - [pyscn](https://github.com/ludo-technologies/pyscn) - Analisador de qualidade de código para Python vibe-coded. Detecta código morto, clones, problemas de complexidade e acoplamento com integração MCP para assistentes de IA.
+- [superblood](https://github.com/yanstd888/superblood) - Harness de agente de programação em pré-alfa, escrito em Blood, com bloqueio de escopo por tarefa, redação de segredos, consciência de cota e fallback em HTTP 429, supervisionado pelo Telegram; ainda não é seguro para chaves de API reais.
 
 ## Gerenciamento de Tarefas para Codificação com IA
 
