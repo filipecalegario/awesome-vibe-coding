@@ -1,4 +1,3 @@
-
 # Awesome Vibe Coding [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) <!-- omit in toc -->
 
 > Uma lista selecionada de referências sobre vibe coding, colaborando com IA para escrever código.
