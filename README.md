@@ -69,6 +69,7 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 ## Plugins and Extensions
 
 - [Cline](https://cline.bot/) - Autonomous AI coding agent for VS Code that plans, creates files, runs builds, and fixes errors using MCP.
+- [Artificial Persona](https://github.com/Artificial-Persona/artificial-persona-plugins) - Shared memory, `AGENTS.md`, skills, files, and MCP connections across Claude Code, Codex, and Cursor (`https://mcp.artificialpersona.org/mcp`). MIT local edition available.
 - [Roo Code](https://roocode.com/) - AI dev team with multiple Modes (Code, Architect, Debug), Cloud Agents, and Slack/GitHub integration.
 - [Kilo Code](https://kilocode.ai/) - Open-source AI coding agent for VS Code, JetBrains, and CLI with Orchestrator mode and Memory Bank.
 - [Amp](https://ampcode.com/) - Frontier coding agent with smart, rush, and deep agent modes. Spun out from Sourcegraph as standalone company.
